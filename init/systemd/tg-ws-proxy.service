@@ -4,9 +4,7 @@ After=network.target
 
 [Service]
 Type=simple
-User=rorka
-WorkingDirectory=/home/rorka/tg-ws-proxy-unix
-ExecStart=/home/rorka/tg-ws-proxy-unix/tg-ws-proxy 8080
+ExecStart=/usr/local/bin/tg-ws-proxy 8080
 Restart=always
 RestartSec=3
 
